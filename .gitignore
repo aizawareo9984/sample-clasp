@@ -4,3 +4,6 @@ node_modules
 .clasp.json
 node_modules
 .env
+.clasp.json
+node_modules
+.env
